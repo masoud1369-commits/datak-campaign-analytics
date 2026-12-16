@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>گزارش کمپین داتک</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div>
+<div class="identity"><span class="mark" dir="ltr">D</span>گزارش کمپین داتک</div>
+<span class="brand" dir="ltr">DATAK  /  CAMPAIGN ANALYTICS</span><span class="pill">دموی تعاملی</span>
+</div></header>
+<main>
+<div class="title row"><div><h1>عملکرد صفحهٔ کمپین</h1><p>آمار هر صفحه با تغییر مقصد کمپین حفظ می‌شود.</p></div>
+<div class="controls"><button id="current" aria-pressed="true">صفحهٔ فعلی</button><button id="previous" aria-pressed="false">صفحهٔ قبلی</button></div></div>
+<section class="grid cols">
+<div class="panel"><p>کل بازدیدها</p><div class="number" id="total"></div><small id="period"></small></div>
+<div class="panel"><p>بازدیدکنندهٔ یکتا</p><div class="number" id="unique"></div><small>با حذف تکرار در کل بازه</small></div>
+<div class="panel"><p>میانگین بازدید روزانه</p><div class="number" id="mean"></div><small>گرد شده به نزدیک‌ترین عدد</small></div>
+</section>
+<section class="panel report"><div class="row"><div><h2 id="campaign"></h2><small id="page"></small></div>
+<div class="controls"><select id="range" aria-label="بازه"><option value="7">۷ روز آخر</option><option value="14">کل دورهٔ ۱۴ روزه</option></select>
+<button class="primary" id="export">دریافت CSV ↓</button></div></div>
+<div id="chart" role="list" aria-label="بازدید روزانه"></div>
+<div class="row"><small>روزهای آذر، به ترتیب از راست به چپ</small><span class="pill" id="peak"></span></div></section>
+<footer>مسعود معینی · نمونهٔ تحلیل بازدید · تمام داده‌ها و نام‌های نمونه ساختگی هستند.</footer>
+</main>
+</body>
+</html>
