@@ -2,7 +2,7 @@
 
 [فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/datak-campaign-analytics/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
 
-When a campaign moves to a new landing page, last week’s report should still describe last week’s page.
+I worked on reporting for [Datak](https://datak.ir/). The campaign destination can change on Monday. A report for Sunday must still refer to Sunday’s page. The reporting dashboard is internal.
 
 ![Demo: campaign totals, unique visitors and daily bars with a page switcher](screens/desktop.png)
 
@@ -13,6 +13,8 @@ When a campaign moves to a new landing page, last week’s report should still d
 I built page-level reporting in a **PHP and WordPress** campaign module. Visits retain the page identity captured at event time. The setting that decides what to track next is separate from the page and date filters used to read historical records.
 
 The reporting workflow supports daily counts, distinct visitors and a spreadsheet export. Two visits by the same person count toward views but contribute just once to the audience for the selected window.
+
+In [PageReport.php](PageReport.php), I filter by page and time before deduplicating event IDs. Two different events by one visitor count as two visits. The end time belongs to the next interval, so adjacent reports cannot both claim midnight.
 
 ### Project architecture
 
