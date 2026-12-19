@@ -2,7 +2,9 @@
 
 [فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/datak-campaign-analytics/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
 
-I worked on reporting for [Datak](https://datak.ir/). The campaign destination can change on Monday. A report for Sunday must still refer to Sunday’s page. The reporting dashboard is internal.
+I built the entire [Datak website](https://datak.ir/) and its features, including [two browser games](https://datak.ir/game_club/). This repository focuses on one reporting decision.
+
+The campaign destination can change on Monday. A report for Sunday must still refer to Sunday’s page. The reporting dashboard is internal.
 
 ![Demo: campaign totals, unique visitors and daily bars with a page switcher](screens/desktop.png)
 
