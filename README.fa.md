@@ -1,6 +1,6 @@
 # داتک | گزارش بازدید و حفظ تاریخچهٔ کمپین
 
-[English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/datak-campaign-analytics/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
+**[دموی زنده](https://masoud1369-commits.github.io/datak-campaign-analytics/)** · [English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/datak-campaign-analytics/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
 کل [سایت داتک](https://datak.ir/) و امکانات آن را ساختم. این مخزن به گزارش کمپین‌ها می‌پردازد. [دو بازی تحت وب داتک](https://datak.ir/game_club/) هم بخش دیگری از همین پروژه‌اند.
 
