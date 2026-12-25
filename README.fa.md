@@ -2,6 +2,10 @@
 
 **[دموی زنده](https://masoud1369-commits.github.io/datak-campaign-analytics/)** · [English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/datak-campaign-analytics/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
+**Laravel · PHP** · [Laravel reporting route](laravel/routes.php) · [PHP preview](laravel/preview.php)
+
+در این نمونهٔ مستقل، شناسهٔ صفحه همراه هر بازدید ذخیره می‌شود. مسیر Laravel بازه را اعتبارسنجی می‌کند و گزارش را به وقت تهران در قالب JSON یا CSV می‌دهد. رویداد تکراری یک بار شمرده می‌شود.
+
 کل [سایت داتک](https://datak.ir/) و امکانات آن را ساختم. این مخزن به گزارش کمپین‌ها می‌پردازد. [دو بازی تحت وب داتک](https://datak.ir/game_club/) هم بخش دیگری از همین پروژه‌اند.
 
 در گزارش‌گیری [داتک](https://datak.ir/) باید می‌شد دوشنبه صفحهٔ کمپین را عوض کرد و همچنان آمار یکشنبه را برای صفحهٔ قبلی گرفت. داشبورد گزارش داخلی است.
@@ -36,3 +40,12 @@ flowchart LR
 با **PHP 8.2 به بالا** دستور `php demo.php` را اجرا کنید. [PageReport.php](PageReport.php) از شش ردیف، سه بازدید و دو مخاطب یکتا برمی‌گرداند؛ رویداد تکراری، صفحهٔ دیگر و زمان دقیق پایان بازه کنار می‌روند.
 
 [کد مرورگر](app.js) · [شیوه‌نامه](style.css) · [مسعود معینی](https://github.com/masoud1369-commits)
+
+## اجرای نمونهٔ مستقل
+
+برای اجرای نمونهٔ مستقل با PHP 8.2 از ریشهٔ مخزن دستورهای زیر را بزنید. برای Laravel پوشهٔ `laravel` و فایل `PageReport.php` را در `examples/campaign/` قرار دهید. در `routes/web.php` عبارت `require base_path("examples/campaign/laravel/routes.php");` را اضافه کنید. نشانی `/campaign-demo/12?from=2026-01-01&days=3&format=csv` سه روز با ۰، ۲ و ۱ بازدید می‌دهد.
+
+```sh
+php laravel/preview.php
+php laravel/preview.php --csv
+```
